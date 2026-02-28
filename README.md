@@ -7,97 +7,33 @@ The main objective of this project is to extract meaningful insights from IPL ma
 
 🎯 Objectives
 
-Perform data cleaning and preprocessing
-
-Analyze team performance over seasons
-
-Identify top batsmen and bowlers
-
-Analyze toss impact on match results
-
-Visualize trends using graphs and plots
-
-Extract actionable insights from IPL dataset
+Perform data cleaning and preprocessing,Analyze team performance over seasons,Identify top batsmen and bowlers,
+Analyze toss impact on match results,Visualize trends using graphs and plots
+,Extract actionable insights from IPL dataset
 
 🛠️ Technologies Used
 
 Python
-
 Pandas
-
 NumPy
-
 Matplotlib
-
 Seaborn
-
-📂 Dataset Information
-
-The dataset contains historical IPL match data including:
-
-Match details
-
-Teams
-
-Venue
-
-Toss winner
-
-Match winner
-
-Player performance
-
-Runs scored
-
-Wickets taken
 
 📊 Exploratory Data Analysis (EDA)
 
 The following analysis was performed:
 
 ✔ Data Cleaning
-
 Handling missing values
-
 Dropping unnecessary columns
-
 Data type correction
-
 ✔ Team Analysis
-
 Most successful team
-
 Win percentage
-
-Home vs Away performance
-
 ✔ Player Analysis
-
-Orange Cap holder analysis
-
-Purple Cap holder analysis
-
-Most consistent players
-
 ✔ Toss Analysis
-
 Toss decision impact
-
 Toss win vs match win comparison
-
-📈 Data Visualization
-
-Used Seaborn and Matplotlib for visualization:
-
-Count plots
-
-Bar plots
-
-Heatmaps
-
-Distribution plots
-
-Pie charts
 
 🔍 Key Insights
 

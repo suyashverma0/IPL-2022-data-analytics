@@ -60,8 +60,6 @@ Run the Jupyter Notebook or Python script
 👨‍💻 Author
 
 Suyash
-BCA (Data Science & AI) Student
-Interested in Data Analytics, Machine Learning & Real-World Problem Solving
 
 ⭐ Future Improvements
 
